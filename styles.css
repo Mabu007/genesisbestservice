@@ -367,3 +367,313 @@ img{display:block;max-width:100%}
   *,*:before,*:after{animation:none!important;transition:none!important}
   [data-reveal]{opacity:1;transform:none}
 }
+
+
+/* =========================================================
+   GENESIS BEST SERVICE — ELECTRIC BLUE / METALLIC IDENTITY
+   Palette: #00BFFF · #0088EE · #0044AA · #FFFFFF
+           #D4D7DC · #8E939B · #3A3D42 · #050505
+   ========================================================= */
+:root{
+  --brand-cyan:#00BFFF;
+  --brand-azure:#0088EE;
+  --brand-cobalt:#0044AA;
+  --brand-white:#FFFFFF;
+  --brand-silver:#D4D7DC;
+  --brand-steel:#8E939B;
+  --brand-charcoal:#3A3D42;
+  --brand-black:#050505;
+
+  /* Existing component aliases mapped to the supplied brand system. */
+  --forest:var(--brand-black);
+  --forest-deep:#000000;
+  --forest-soft:var(--brand-charcoal);
+  --lime:var(--brand-azure);
+  --lime-dark:var(--brand-cyan);
+  --cream:var(--brand-black);
+  --paper:#111317;
+  --mint:#171a1f;
+  --mint-2:#20242a;
+  --ink:var(--brand-silver);
+  --muted:var(--brand-steel);
+  --line:#34383f;
+  --orange:var(--brand-cyan);
+  --shadow:0 24px 70px rgba(0,0,0,.48);
+  font-family:"Montserrat",sans-serif;
+  color:var(--brand-silver);
+  background:var(--brand-black);
+}
+html,body{background:var(--brand-black);color:var(--brand-silver);font-family:"Montserrat",sans-serif}
+body{background:radial-gradient(ellipse at 50% -15%,#0b1b2d 0,transparent 46%),var(--brand-black)}
+a{color:inherit}
+::selection{background:var(--brand-cyan);color:#00101c}
+
+/* Display typography: use Michroma sparingly, like the wordmark. */
+.hero h1,.section-heading-row h2,.diagnostic-intro h2,.how-title h2,
+.about-copy h2,.contact-inner h2{
+  font-family:"Michroma",sans-serif;
+  font-weight:400;
+  text-transform:uppercase;
+  letter-spacing:.035em;
+  line-height:1.3;
+  color:var(--brand-white);
+}
+.hero h1{font-size:clamp(30px,3.5vw,49px);letter-spacing:.035em;line-height:1.42;margin:25px 0 18px}
+.hero h1 em,.section-heading-row h2 em,.diagnostic-intro h2 em,
+.how-title h2 em,.about-copy h2 em,.contact-inner h2 em{
+  color:var(--brand-cyan);
+  font-style:normal;
+}
+.section-heading-row h2,.diagnostic-intro h2,.how-title h2,
+.about-copy h2,.contact-inner h2{
+  font-size:clamp(27px,3.2vw,43px);
+  letter-spacing:.025em;
+  line-height:1.45;
+}
+body,p,li,.hero-intro,.diagnostic-description,.service-copy p,
+.site-nav a,.announcement,.proof-strip,.site-footer,.form-field,
+.diagnostic-status,.diagnostic-disclaimer,.share-note{
+  font-family:"Montserrat",sans-serif;
+}
+p{color:var(--brand-steel)}
+.eyebrow,.section-overline,.panel-topline small,.result-eyebrow,
+.result-label,.announcement,.hero-bottom,.image-caption,.gallery-endline,
+.service-number,.diagnostic-kicker,.diagnostic-index,.contact-bottom{
+  font-family:"Montserrat",sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.22em;
+  font-weight:600;
+}
+.eyebrow{color:var(--brand-steel);font-size:8px}
+.eyebrow-dark{color:var(--brand-steel)}
+.eyebrow-line{background:linear-gradient(90deg,var(--brand-cyan),var(--brand-azure))}
+.section-overline{color:var(--brand-cyan)}
+.button,.header-cta,.upload-action,.report-copy,.start-again,
+.service-item>a,.text-arrow,.contact-phone,.mobile-call strong{
+  font-family:"Chakra Petch",sans-serif;
+  font-style:italic;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+}
+.button{border-radius:999px;font-size:11px;color:var(--brand-white)}
+.button span,.button .submit-arrow{font-family:"Chakra Petch",sans-serif}
+.button-lime{background:linear-gradient(115deg,var(--brand-azure),var(--brand-cyan));color:#00101c}
+.button-lime:hover{background:linear-gradient(115deg,var(--brand-cyan),var(--brand-azure));box-shadow:0 12px 34px #0088ee55}
+.button-dark{background:var(--brand-charcoal);color:var(--brand-white);border:1px solid #656b74}
+.button-dark span{color:var(--brand-cyan)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--brand-cyan);outline-offset:4px
+}
+
+/* Top navigation and hero. */
+.announcement{background:#000;color:var(--brand-steel);border-bottom:1px solid #252a31}
+.announcement-dot{background:var(--brand-cyan);box-shadow:0 0 0 4px #00bfff20}
+.announcement a{color:var(--brand-cyan)}
+.site-header{background:rgba(5,5,5,.91);border-bottom:1px solid #252a31;backdrop-filter:blur(18px)}
+.brand img,.footer-brand img{filter:drop-shadow(0 0 12px #0088ee24)}
+.site-nav a{color:var(--brand-silver);font-family:"Montserrat",sans-serif;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.site-nav a:hover{color:var(--brand-cyan)}
+.header-cta{background:linear-gradient(110deg,var(--brand-azure),var(--brand-cyan));color:#00101b;border:1px solid #51ceff55}
+.header-cta span{color:#00101b}
+.header-cta:hover{background:var(--brand-cyan);color:#00101b}
+.menu-toggle span{background:var(--brand-silver)}
+.site-nav.open{background:#080a0d;border-top:1px solid #303842;box-shadow:0 20px 25px #000a}
+.hero{
+  background:
+    radial-gradient(ellipse at 90% 14%,#0044aa35 0,transparent 34%),
+    radial-gradient(ellipse at 0% 100%,#0088ee20 0,transparent 45%),
+    linear-gradient(120deg,#050505 0%,#090c11 55%,#07111c 100%);
+}
+.hero:before{border-color:#00bfff35;box-shadow:0 0 0 35px #0088ee0e,0 0 0 70px #0088ee08}
+.hero-intro{color:#b3b8c0;max-width:500px}
+.call-icon{border-color:#58616c;color:var(--brand-cyan)}
+.call-link small{color:var(--brand-steel);font-family:"Montserrat",sans-serif;letter-spacing:.18em}
+.call-link strong{font-family:"Chakra Petch",sans-serif;color:var(--brand-white);font-size:14px;letter-spacing:.04em}
+.hero-note strong{color:var(--brand-silver)}
+.hero-note small{color:var(--brand-steel)}
+.note-check{background:#082b4a;color:var(--brand-cyan);border:1px solid #0088ee55}
+.hero-image{background:#141a22;border:1px solid #65717c55;box-shadow:0 28px 70px #0009}
+.hero-image img{filter:saturate(.72) contrast(1.08)}
+.image-scrim{background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.image-caption{color:#fff}
+.caption-dot{background:var(--brand-cyan);box-shadow:0 0 12px #00bfff}
+.photo-float{background:#101419;border:1px solid #404a55;box-shadow:0 18px 50px #0009}
+.photo-float-icon{background:linear-gradient(135deg,var(--brand-cyan),var(--brand-azure));color:#00101b}
+.photo-float small{color:var(--brand-steel)}
+.photo-float strong{font-family:"Michroma",sans-serif;font-size:11px;letter-spacing:.03em;color:var(--brand-white)}
+.photo-float em{color:var(--brand-cyan)}
+.hero-sticker{background:linear-gradient(145deg,var(--brand-cyan),var(--brand-azure) 65%,var(--brand-cobalt));color:#fff;box-shadow:0 12px 32px #0088ee44}
+.hero-bottom{border-color:#30353c;color:var(--brand-steel)}
+.hero-bottom a{color:var(--brand-cyan)}
+
+/* Credibility strip and diagnostics. */
+.proof-strip{background:linear-gradient(100deg,#111419,#1a1e24 55%,#10151d);border-top:1px solid #2f353e;border-bottom:1px solid #303741}
+.proof-icon{border-color:#00bfff66;color:var(--brand-cyan)}
+.proof-strip strong{font-family:"Chakra Petch",sans-serif;font-style:italic;font-size:12px;letter-spacing:.04em;color:var(--brand-silver)}
+.proof-strip small{color:var(--brand-steel)}
+.diagnostic-section{
+  background:
+    radial-gradient(circle at 97% 3%,#0044aa35 0,transparent 27%),
+    radial-gradient(circle at 0% 92%,#0088ee18 0,transparent 34%),
+    #080a0d;
+}
+.diagnostic-section:after{border-color:#00bfff30;box-shadow:0 0 0 28px #0088ee0a,0 0 0 58px #0088ee06}
+.diagnostic-intro h2{color:var(--brand-white)}
+.diagnostic-description{color:#aeb5be}
+.diagnostic-benefits{border-color:#303842}
+.diagnostic-benefits>div{border-color:#303842}
+.diagnostic-benefits>div>span{font-family:"Chakra Petch",sans-serif;font-style:italic;color:var(--brand-cyan);font-size:12px}
+.diagnostic-benefits strong{font-family:"Chakra Petch",sans-serif;font-size:13px;color:var(--brand-silver)}
+.diagnostic-benefits small{color:var(--brand-steel)}
+.urgent-note{background:#241b11;border-color:#675034}
+.urgent-note-mark{background:#f0bd76;color:#23170d}
+.urgent-note p{color:#d4c3a7}
+.urgent-note strong{color:#fff0d8}
+.diagnostic-panel{background:linear-gradient(150deg,#171a20,#0e1116);border:1px solid #3a414a;box-shadow:0 28px 80px #000b}
+.panel-spark{background:linear-gradient(135deg,var(--brand-cyan),var(--brand-azure));color:#00101c}
+.panel-topline small{color:var(--brand-steel)}
+.panel-topline h3{font-family:"Michroma",sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--brand-white);font-size:15px}
+.panel-status{color:var(--brand-cyan);background:#071d2d;border:1px solid #0088ee55}
+.panel-status i{background:var(--brand-cyan);box-shadow:0 0 0 3px #00bfff25}
+.upload-zone{border-color:#42617a;background:linear-gradient(145deg,#0d1823,#11161d)}
+.upload-zone.is-dragging{border-color:var(--brand-cyan);background:#0b2235}
+.upload-label strong{font-family:"Chakra Petch",sans-serif;font-size:14px;color:var(--brand-silver);letter-spacing:.03em}
+.upload-label small{color:var(--brand-steel)}
+.upload-icon{background:#092b47;color:var(--brand-cyan);border:1px solid #0088ee5c}
+.upload-action{color:var(--brand-cyan);border-color:#0088ee88}
+.photo-preview{color:var(--brand-silver)}
+.photo-preview img{background:#1c222b;border:1px solid #3a424d}
+.photo-preview-meta strong{font-family:"Montserrat",sans-serif;color:var(--brand-white)}
+.photo-preview-meta small{color:var(--brand-steel)}
+.remove-photo{background:#171b21;color:var(--brand-silver);border-color:#424b56}
+.form-field>span{font-family:"Montserrat",sans-serif;color:var(--brand-silver);font-weight:600}
+.form-field>span b{color:var(--brand-cyan)}
+.form-field>span small{color:var(--brand-steel)}
+.form-field input,.form-field select,.form-field textarea{
+  background:#090c10;border:1px solid #3a414a;color:var(--brand-silver);
+  font-family:"Montserrat",sans-serif;border-radius:10px
+}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#737d89}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--brand-cyan);box-shadow:0 0 0 3px #00bfff1a}
+.form-field select{background-color:#090c10;background-image:linear-gradient(45deg,transparent 50%,#00bfff 50%),linear-gradient(135deg,#00bfff 50%,transparent 50%)}
+.field-counter{color:var(--brand-steel)}
+.consent-row{color:#9ca5af}
+.consent-row input{accent-color:var(--brand-azure)}
+.diagnostic-submit{background:linear-gradient(110deg,var(--brand-azure),var(--brand-cyan));color:#00101c}
+.diagnostic-submit .submit-label{color:#00101c}
+.diagnostic-submit .submit-arrow{color:#00101c}
+.diagnostic-status{color:var(--brand-steel)}
+.diagnostic-status.is-error{color:#ff8b82}
+.diagnostic-status.is-working{color:var(--brand-cyan)}
+.diagnostic-results{border-color:#343b44}
+.result-eyebrow,.result-label{color:var(--brand-cyan)}
+.results-head h3{font-family:"Michroma",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em;color:var(--brand-white);font-size:15px;line-height:1.6}
+.urgency-pill{background:#082b43;color:var(--brand-cyan);border:1px solid #0088ee66}
+.urgency-pill[data-level="soon"]{background:#2d291b;color:#f0cb76;border-color:#80672a}
+.urgency-pill[data-level="urgent"]{background:#342417;color:#ffb45e;border-color:#8b5622}
+.urgency-pill[data-level="emergency"]{background:#3a1717;color:#ff8b82;border-color:#9f3939}
+.urgency-reason{background:#211d15;color:#e3d3b5;border-left-color:#c79f56}
+.result-summary{color:#b1bac4}
+.result-block{border-color:#343b44}
+.result-block ul{color:#c0c7cf}
+.cause-item{background:#151b22;border-left-color:var(--brand-cyan);border-radius:10px}
+.cause-item strong{font-family:"Chakra Petch",sans-serif;color:var(--brand-silver);font-size:12px}
+.cause-item p{color:#a3adb8}
+.cause-item small{color:var(--brand-cyan)}
+.result-professional{background:#101c28;border:1px solid #16466b;border-radius:12px}
+.result-professional strong{font-family:"Chakra Petch",sans-serif;color:var(--brand-white);font-size:12px}
+.result-professional p{color:#bdc6d0}
+.result-professional small{color:#9ec9e8}
+.report-copy{background:#11161d;border:1px solid #46515e;color:var(--brand-silver)}
+.share-note{color:var(--brand-steel)}
+.start-again{color:var(--brand-cyan)}
+.diagnostic-disclaimer{border-color:#343b44;color:#7e8995}
+
+/* Services and process: less decorative green, more clear metal and blue. */
+.services-section{background:#050505}
+.section-heading-row h2{color:var(--brand-white)}
+.section-heading-row>p{color:#a3adb8}
+.service-list{border-color:#3a3d42}
+.service-item{border-color:#34383f;border-radius:14px}
+.service-item:hover{background:#111821}
+.service-number{color:var(--brand-steel)}
+.service-icon{background:#0b2134;color:var(--brand-cyan);border:1px solid #0088ee55}
+.service-copy h3{font-family:"Chakra Petch",sans-serif;font-size:17px;font-weight:700;font-style:italic;color:var(--brand-silver);letter-spacing:.02em}
+.service-copy p{color:#a3adb8}
+.service-item>a{color:var(--brand-cyan)}
+.services-footnote{background:#11171f;border:1px solid #343e49}
+.footnote-mark{background:linear-gradient(135deg,var(--brand-cyan),var(--brand-azure));color:#00101c}
+.services-footnote p{color:#aab4bf}
+.services-footnote strong{color:var(--brand-white)}
+.services-footnote a{color:var(--brand-cyan)}
+
+/* Dark section, gallery and company introduction. */
+.how-section{background:linear-gradient(130deg,#080a0d,#111721 60%,#071321);border-top:1px solid #242c36;border-bottom:1px solid #242c36}
+.how-section:after{border-color:#00bfff28;box-shadow:0 0 0 55px #0088ee09,0 0 0 110px #0088ee05}
+.how-title h2{color:var(--brand-white)}
+.how-title>p,.how-step p{color:#a5b0bc}
+.text-arrow{color:var(--brand-cyan)}
+.how-steps{border-color:#39424d}
+.how-step{border-color:#39424d}
+.how-step>span:first-child{color:var(--brand-cyan);font-family:"Chakra Petch",sans-serif;font-style:italic;font-size:13px}
+.how-step h3{font-family:"Chakra Petch",sans-serif;font-style:italic;color:var(--brand-silver);font-size:17px}
+.step-check{border-color:#00bfff70;color:var(--brand-cyan)}
+.work-section{background:#050505}
+.work-section .section-heading-row h2{color:var(--brand-white)}
+.work-section .section-heading-row>p{color:#a3adb8}
+.work-photo{background:#181d24;border:1px solid #333b45}
+.work-photo img{filter:saturate(.72) contrast(1.08)}
+.work-photo:after{background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.work-photo figcaption{font-family:"Chakra Petch",sans-serif;font-style:italic;font-size:10px;letter-spacing:.08em}
+.work-photo figcaption span{color:var(--brand-cyan)}
+.gallery-endline{border-color:#34383f;color:var(--brand-steel)}
+.about-section{background:linear-gradient(120deg,#0b0d11,#121820);border-top:1px solid #2c333c;border-bottom:1px solid #2c333c}
+.about-photo{background:#151a20;border:1px solid #4a5662;box-shadow:0 22px 58px #0009}
+.about-photo>img{filter:saturate(.7) contrast(1.08)}
+.about-photo-tag{background:linear-gradient(120deg,var(--brand-cyan),var(--brand-azure));color:#00101b}
+.about-copy h2{color:var(--brand-white)}
+.about-copy>p{color:#b0bac4}
+.about-values{border-color:#3a414a}
+.about-values>div{border-color:#3a414a}
+.about-values>div>span{font-family:"Chakra Petch",sans-serif;color:var(--brand-cyan);font-style:italic;font-size:12px}
+.about-values strong{font-family:"Chakra Petch",sans-serif;color:var(--brand-silver);font-size:13px}
+.about-values small{color:var(--brand-steel)}
+
+/* Contact and footer. */
+.contact-section{background:radial-gradient(circle at 85% 18%,#0044aa44,transparent 31%),linear-gradient(120deg,#050505,#111820);border-top:1px solid #343d47}
+.contact-inner h2{color:var(--brand-white)}
+.contact-inner>div:first-child>p{color:#b5bec8}
+.contact-actions .button{font-size:12px}
+.contact-phone small{color:var(--brand-steel);font-family:"Montserrat",sans-serif;font-weight:600;letter-spacing:.2em}
+.contact-phone strong{font-family:"Chakra Petch",sans-serif;font-style:italic;color:var(--brand-white);letter-spacing:.04em}
+.contact-bottom{border-color:#3a414a;color:var(--brand-steel)}
+.contact-orb{border-color:#00bfff32}
+.contact-orb-one{box-shadow:0 0 0 35px #0088ee0d,0 0 0 70px #0088ee07}
+.site-footer{background:#000;border-top:1px solid #303842;color:var(--brand-steel)}
+.site-footer p{color:#aab2bc}
+.site-footer>a:last-child{color:var(--brand-cyan)}
+.mobile-call{background:linear-gradient(105deg,var(--brand-azure),var(--brand-cyan));color:#00101b;box-shadow:0 -5px 24px #0088ee35}
+.mobile-call span{font-family:"Montserrat",sans-serif;font-size:8px;letter-spacing:.18em}
+.mobile-call strong{color:#00101b;font-size:14px}
+
+/* Keep the palette and hierarchy consistent on smaller screens. */
+@media(max-width:760px){
+  .site-nav.open{background:#080a0d}
+  .hero{background:radial-gradient(ellipse at 85% 14%,#0044aa38,transparent 38%),linear-gradient(145deg,#050505,#0b1119)}
+  .hero h1{font-size:clamp(27px,7.1vw,42px);line-height:1.5;letter-spacing:.02em}
+  .diagnostic-section{background:radial-gradient(circle at 100% 0%,#0044aa30,transparent 33%),#080a0d}
+  .diagnostic-intro h2,.section-heading-row h2,.how-title h2,.about-copy h2,.contact-inner h2{font-size:clamp(25px,7vw,38px);line-height:1.5}
+  .proof-strip{padding:19px 6%}
+  .proof-strip>div{border-color:#343a43}
+  .service-copy h3{font-size:14px}
+  .work-photo figcaption{font-size:8px}
+  .about-section{background:linear-gradient(160deg,#0b0d11,#131a22)}
+}
+@media(max-width:390px){
+  .hero h1{font-size:25px;line-height:1.55}
+  .photo-float strong{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  [data-reveal]{opacity:1;transform:none}
+}
