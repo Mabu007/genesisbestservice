@@ -172,7 +172,7 @@ module.exports = async function handler(req, res) {
         ],
         text: { format: { type: "json_schema", name: "genesis_plumbing_assessment", strict: true, schema: assessmentSchema } }
       }),
-      signal: AbortSignal.timeout(50000)
+      signal: AbortSignal.timeout(40000)
     });
   } catch (error) {
     console.error("Genesis diagnosis request failed:", error?.name || "network_error");
