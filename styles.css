@@ -677,3 +677,51 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){
   [data-reveal]{opacity:1;transform:none}
 }
+
+/* Free Genesis app landing-page section */
+.app-section{
+  position:relative;overflow:hidden;padding:112px 0;
+  background:radial-gradient(ellipse at 88% 45%,#0044aa30,transparent 38%),linear-gradient(120deg,#080b10,#101923 58%,#05090f);
+  border-top:1px solid #283746;border-bottom:1px solid #283746;
+}
+.app-promo{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.82fr);gap:clamp(42px,8vw,110px);align-items:center}
+.app-promo-copy h2{font:400 clamp(28px,3.5vw,46px)/1.45 "Michroma",sans-serif;text-transform:uppercase;letter-spacing:.025em;color:#fff;margin:18px 0}
+.app-promo-copy h2 em{font-style:normal;color:var(--brand-cyan)}
+.app-promo-copy>p:not(.section-overline){max-width:650px;color:#b1bac4;font-size:14px;line-height:1.95}
+.app-promo-points{display:grid;gap:0;margin:30px 0;border-top:1px solid #34404c}
+.app-promo-points>div{display:flex;gap:18px;align-items:flex-start;padding:16px 0;border-bottom:1px solid #34404c}
+.app-promo-points>div>span{font:italic 700 13px "Chakra Petch",sans-serif;color:var(--brand-cyan);padding-top:2px}
+.app-promo-points p{display:grid;gap:5px;margin:0}
+.app-promo-points strong{font:italic 700 15px "Chakra Petch",sans-serif;color:#e8edf2}
+.app-promo-points small{font:400 11px/1.6 "Montserrat",sans-serif;color:#929eaa}
+.app-download-button{display:inline-flex;margin-top:2px;min-height:54px;padding:0 27px}
+.app-promo-note{display:block;margin-top:13px;color:#84909c;font:600 9px "Montserrat",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.app-promo-visual{position:relative;min-height:470px;display:grid;place-items:center}
+.app-visual-orbit{position:absolute;width:min(92%,430px);aspect-ratio:1;border:1px solid #00bfff35;border-radius:50%;box-shadow:0 0 0 35px #0088ee0b,0 0 0 75px #0088ee08,0 0 85px #0088ee12}
+.app-visual-card{position:relative;z-index:1;width:min(100%,350px);min-height:390px;padding:36px 34px;border:1px solid #526170;border-radius:22px;background:linear-gradient(150deg,#1b2733,#0a1018 72%);box-shadow:0 35px 90px #000b,0 0 45px #0088ee18;display:flex;flex-direction:column;align-items:flex-start}
+.app-visual-mark{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--brand-cyan),var(--brand-azure));color:#00101b;font-size:25px;margin-bottom:23px}
+.app-visual-card>small{font:600 8px "Montserrat",sans-serif;letter-spacing:.23em;color:#a4b0bd}
+.app-visual-card>strong{font:400 22px/1.65 "Michroma",sans-serif;color:#fff;margin:22px 0}
+.app-visual-card>strong em{font-style:normal;color:var(--brand-cyan);font-size:15px}
+.app-visual-divider{width:100%;height:1px;background:#3a4653;margin:0 0 18px}
+.app-visual-feature{font:700 10px "Chakra Petch",sans-serif;letter-spacing:.12em;color:#c5cdd6;padding:9px 0}
+.app-visual-free{margin-top:auto;padding:10px 14px;border:1px solid #00bfff77;border-radius:999px;color:var(--brand-cyan);font:700 9px "Chakra Petch",sans-serif;letter-spacing:.15em}
+.app-float .photo-float-icon{font-size:25px}
+.mobile-app-cta{background:linear-gradient(105deg,var(--brand-azure),var(--brand-cyan));color:#00101b}
+@media(max-width:900px){
+  .app-section{padding:82px 0}
+  .app-promo{grid-template-columns:1fr;gap:32px}
+  .app-promo-visual{min-height:400px}
+}
+@media(max-width:760px){
+  .app-section{padding:72px 0 88px}
+  .app-promo{gap:20px}
+  .app-promo-copy h2{font-size:clamp(25px,7vw,38px);line-height:1.5}
+  .app-promo-copy>p:not(.section-overline){font-size:12px}
+  .app-promo-visual{min-height:370px}
+  .app-visual-card{width:min(88%,330px);min-height:350px;padding:28px}
+  .app-visual-card>strong{font-size:19px}
+  .app-promo-note{font-size:8px;line-height:1.7}
+  .mobile-app-cta span{font-size:7px}
+  .mobile-app-cta strong{font-size:12px}
+}
