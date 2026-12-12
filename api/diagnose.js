@@ -79,6 +79,7 @@ function safeAssessment(value) {
   if (typeof value.is_plumbing_related !== "boolean") return false;
   if (!["routine", "soon", "urgent", "emergency"].includes(value.urgency)) return false;
   if (!Array.isArray(value.visible_observations) || !Array.isArray(value.possible_causes) || !Array.isArray(value.safe_next_steps)) return false;
+  if (!value.visible_observations.every((item) => typeof item === "string") || !value.safe_next_steps.every((item) => typeof item === "string")) return false;
   return value.possible_causes.every((item) => item && typeof item.cause === "string" && typeof item.explanation === "string" && ["low", "medium", "high"].includes(item.likelihood));
 }
 
@@ -166,7 +167,7 @@ module.exports = async function handler(req, res) {
           { role: "system", content: [{ type: "input_text", text: systemPrompt }] },
           { role: "user", content: [
             { type: "input_text", text: userContext },
-            { type: "input_image", image_url: imageDataUrl, detail: "low" }
+            { type: "input_image", image_url: imageDataUrl, detail: "high" }
           ] }
         ],
         text: { format: { type: "json_schema", name: "genesis_plumbing_assessment", strict: true, schema: assessmentSchema } }
