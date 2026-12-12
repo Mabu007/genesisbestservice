@@ -215,7 +215,7 @@ module.exports = async function handler(req, res) {
     const response = await upstream.json();
     const outputText = getOutputText(response);
     if (!outputText) throw new Error("No assessment text returned.");
-    const jsonText = outputText.replace(/^\\`\\`\\`(?:json)?\\s*/i, "").replace(/\\s*\\`\\`\\`$/, "");
+    const jsonText = outputText.trim();
     const assessment = JSON.parse(jsonText);
     if (!safeAssessment(assessment)) throw new Error("Assessment did not match the expected format.");
     return sendJson(res, 200, { assessment });
