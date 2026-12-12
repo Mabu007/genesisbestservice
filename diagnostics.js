@@ -139,6 +139,7 @@
       "",
       "ASSESSMENT: " + (assessment.issue_title || "Plumbing issue review"),
       "URGENCY: " + String(assessment.urgency || "review").toUpperCase(),
+      "Urgency reason: " + (assessment.urgency_reason || ""),
       "Summary: " + (assessment.summary || ""),
       "",
       "VISIBLE OBSERVATIONS:",
@@ -165,6 +166,7 @@
     const urgency = document.querySelector("#result-urgency");
     urgency.textContent = String(assessment.urgency || "routine").replaceAll("_", " ").toUpperCase();
     urgency.dataset.level = assessment.urgency || "routine";
+    document.querySelector("#result-urgency-reason").textContent = assessment.urgency_reason || "A plumber should confirm how quickly this needs attention.";
     fillList("#result-observations", assessment.visible_observations, "No clear plumbing features could be identified from this photo.");
     fillList("#result-next-steps", assessment.safe_next_steps, "Ask a qualified plumber to assess the issue before attempting a repair.");
     const causes = document.querySelector("#result-causes");
